@@ -1,0 +1,12 @@
+from ~/ros2_docker_area2/ros2_ws/docker_ros2_tutorial  use these commands to build and start container.
+
+ docker compose -f 05_ros2_control/compose.ros2_control.yaml build
+ docker compose -f 05_ros2_control/compose.ros2_control.yaml up 
+docker ps
+ docker exec -it 11f4b801671b bash
+
+put source in 
+~/ros2_docker_area2/ros2_ws/src as shared with 
+/home/ros/ros2_ws on container
+build from within container in  /home/ros/ros2_ws with 
+colcon build
