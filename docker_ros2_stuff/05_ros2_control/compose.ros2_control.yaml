@@ -43,7 +43,9 @@ services:
       - QT_X11_NO_MITSHM=1
       # - NVIDIA_DRIVER_CAPABILITIES=all
       # - NVIDIA_VISIBLE_DEVICES=all
-    #devices: # linux only
+    devices: # linux only
+      - /dev/i2c-1:/dev/i2c-1
+      - /dev/serial/by-id/usb-Basicmicro_Inc._USB_Roboclaw_2x15A-if00
     #  - /dev/dri:/dev/dri
     volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix:rw
