@@ -1,4 +1,5 @@
-FROM osrf/ros:humble-desktop-full
+#FROM osrf/ros:humble-desktop-full
+FROM ros:humble-ros-base
 
 RUN apt-get update \
   && apt-get install -y \

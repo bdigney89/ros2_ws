@@ -1,3 +1,6 @@
+
+ # Note: Run `xhost +local:docker` on the host before starting this container
+
 Jazzy
 docker compose -f 05_ros2_control/compose.ros2_control.yaml build
 docker compose -f 05_ros2_control/compose.ros2_control.yaml up
